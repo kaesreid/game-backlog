@@ -1,0 +1,50 @@
+<%- include("partials/header") %>
+
+<h1>Recommend a Game</h1>
+
+<p>
+    Have a game you think I should play?
+    Enter the game's title, choose a genre, and tell me why it's worth playing.
+</p>
+
+<form action="/recommend" method="POST">
+    <p>
+        <label for="gameTitle">Game Title:</label>
+        <input
+            type="text"
+            id="gameTitle"
+            name="gameTitle"
+            required
+        >
+    </p>
+
+    <p>
+        <label for="genre">Game Genre:</label>
+        <select id="genre" name="genre" required>
+            <option value="">Select a genre</option>
+            <option value="Action">Action</option>
+            <option value="Adventure">Adventure</option>
+            <option value="RPG">RPG</option>
+            <option value="Puzzle">Puzzle</option>
+            <option value="Shooter">Shooter</option>
+            <option value="Racing">Racing</option>
+            <option value="Other">Other</option>
+        </select>
+    </p>
+
+    <p>
+        <label for="reason">
+            Why do you recommend this game?
+        </label>
+        <textarea
+            id="reason"
+            name="reason"
+            rows="4"
+            required
+        ></textarea>
+    </p>
+
+    <button type="submit">Submit Recommendation</button>
+</form>
+
+<%- include("partials/footer") %>

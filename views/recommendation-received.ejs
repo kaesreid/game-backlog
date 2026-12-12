@@ -1,0 +1,18 @@
+<%- include("partials/header") %>
+
+<h1>Recommendation Received!</h1>
+
+<p>
+    Thanks for recommending
+    <strong><%= gameTitle %></strong>.
+</p>
+
+<h2>Recommendation Details</h2>
+
+<p><strong>Game:</strong> <%= gameTitle %></p>
+<p><strong>Genre:</strong> <%= genre %></p>
+<p><strong>Reason:</strong> <%= reason %></p>
+
+<a href="/recommend">Recommend Another Game</a>
+
+<%- include("partials/footer") %>
