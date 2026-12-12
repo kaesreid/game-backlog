@@ -19,3 +19,7 @@ Node.js, Express, EJS, HTML, and CSS.
 2. Run npm ci to install dependencies.
 3. Run npm start.
 4. Open http://localhost:3000. Press Ctrl+C to stop the local server.
+
+## Live site
+
+[Game Backlog Tracker](https://game-backlog-zgkn.onrender.com/)
